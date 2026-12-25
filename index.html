@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="OPIc 연습">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>OPIc 연습</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fb;color:#1f2937;font:16px/1.55 system-ui,-apple-system,"Malgun Gothic",sans-serif;padding:0 0 calc(76px + env(safe-area-inset-bottom))}
+main{max-width:640px;margin:0 auto;padding:14px}
+h2{font-size:18px;margin:18px 0 8px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px;margin-bottom:12px}
+button,a.btn{font:inherit;border:0;border-radius:10px;padding:11px 14px;background:#e8edfb;color:#1d4ed8;text-decoration:none;display:inline-block;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.45}
+.primary{background:#2563eb;color:#fff;font-weight:700}
+.big{width:100%;padding:16px;font-size:18px;margin-bottom:10px}
+.rec{background:#dc2626;color:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.grid button{background:#fff;border:1px solid #e5e7eb;color:#1f2937;text-align:left}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid #e5e7eb;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;background:#fff;color:#6b7280;border-radius:0;padding:14px 0}
+nav button.on{color:#2563eb;font-weight:700}
+.muted{color:#6b7280;font-size:14px}
+.en{font-size:18px}
+.ok{color:#15803d}.bad{color:#dc2626;font-weight:700;text-decoration:underline}
+input,textarea{width:100%;font:inherit;padding:10px;border:1px solid #d1d5db;border-radius:8px;margin:4px 0 12px}
+textarea{height:180px;font-size:13px}
+#msg{position:fixed;left:12px;right:12px;bottom:calc(80px + env(safe-area-inset-bottom));background:#111827;color:#fff;padding:12px;border-radius:10px;display:none;z-index:9;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<main id="view"></main>
+<div id="msg"></div>
+<nav>
+<button data-tab="topics">주제</button>
+<button data-tab="practice">연습</button>
+<button data-tab="result">내 답변</button>
+<button data-tab="settings">설정</button>
+</nav>
+<script src="speech-sdk.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
